@@ -1,10 +1,12 @@
 # MutanoX
 
-Site pessoal do MutanoX — mestre hacker, visualizers em anime, sites premium, bots e venda de DBs.
+Site pessoal do MutanoX — Hacker Ético do Bem, visualizers em anime, sites premium, bots e venda de DBs.
 
 **Ao vivo:** https://mutanox-site.vercel.app
 
-Página única (`index.html`) com cena 3D, imagem de fundo, animações e introdução, apresentando as quatro frentes do MutanoX:
+**Contato:** Instagram [@mutano.x.dark](https://www.instagram.com/mutano.x.dark)
+
+Página única (`index.html`) com cena 3D, imagem de fundo, animações, introdução e carrossel animado, apresentando as quatro frentes do MutanoX:
 
 - **Sites premium** para barbearias e salões de Campo Grande, MS — prévia antes de pagar, preço fechado.
 - **Visualizers em anime** — capa própria, legenda karaokê e dançarina, publicados no TikTok e no Instagram.
